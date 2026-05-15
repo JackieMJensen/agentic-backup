@@ -1,0 +1,6 @@
+[Unit]
+Description=Backup Stack failure alert for %i
+
+[Service]
+Type=oneshot
+ExecStart=/opt/backup-stack/scripts/notify_failure.sh %i

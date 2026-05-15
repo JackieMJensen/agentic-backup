@@ -1,0 +1,13 @@
+# Never commit real secrets or host-specific runtime files
+config/backup.env
+config/sqlite_sources.txt
+config/folder_sources.txt
+secrets/restic-password
+secrets/telegram.env
+
+# Keep templates only
+!config/backup.env.example
+!config/sqlite_sources.txt.example
+!config/folder_sources.txt.example
+!secrets/restic-password.example
+!secrets/telegram.env.example
